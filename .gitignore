@@ -1,0 +1,11 @@
+dist/
+coverage.out
+*.test
+*.exe
+*.pem
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+.env
+.DS_Store
